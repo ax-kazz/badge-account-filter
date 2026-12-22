@@ -4,6 +4,10 @@
   "version": "1.0.0",
   "description": "未読バッジ（Dock / タスクバー）に数えるアカウントを選べるようにします。",
   "author": "Kazuhiro Ono",
+  "icons": {
+    "32": "icon.svg",
+    "64": "icon.svg"
+  },
   "browser_specific_settings": {
     "gecko": {
       "id": "badge-account-filter@ax-kazz.github.io",
