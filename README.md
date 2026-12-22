@@ -1,4 +1,4 @@
-# Badge Account Filter for Thunderbird
+# <img src="src/icon.svg" width="48" height="48" align="absmiddle" alt=""> Badge Account Filter for Thunderbird
 
 Thunderbird の未読バッジ（macOS の Dock、Windows のタスクバー）に数えるアカウントを選べるアドオンです。
 
