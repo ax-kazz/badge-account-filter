@@ -1,20 +1,19 @@
 # <img src="src/icon.svg" width="48" height="48" align="absmiddle" alt=""> Badge Account Filter for Thunderbird
 
-Thunderbird の未読バッジ（macOS の Dock、Windows のタスクバー）に数えるアカウントを選べるアドオンです。
+Thunderbird の未読バッジ（macOS の Dock、Windows のタスクバー）を、アカウントを選んで表示するためのアドオンです。
 
 Choose which accounts count toward Thunderbird's unread badge (macOS Dock / Windows taskbar).
 
 ## 特徴
 
-- アカウントごとに「バッジに数える／数えない」を切り替えられる
+- バッジの未読数をアカウントを選んで表示します
+- 複数のアカウントを選ぶと、それぞれを合算した未読数が表示されます
 - バッジの描画は Thunderbird 本体のまま（Mac・Windows 共通で動作）
-- 後から追加したアカウントは「数える」側になる
-- アドオンを無効にすると、全アカウントを数える状態に戻る
 
 ## 動作環境
 
 - Thunderbird 140 以降
-- 未読数を表示するバッジが対象（`mail.biff.use_new_count_in_badge` が `true` の「新着数」表示には効かない）
+- 未読数を表示するバッジが対象（`mail.biff.use_new_count_in_badge` が `true` の「新着数」表示には、効果がありません）
 
 ## インストール
 
@@ -23,7 +22,9 @@ Choose which accounts count toward Thunderbird's unread badge (macOS Dock / Wind
 
 ## 使い方
 
-アドオン一覧の「Badge Account Filter」→「設定」で、バッジに数えないアカウントのチェックを外します。変更はすぐ反映されます。
+アドオン一覧の「Badge Account Filter」→「設定」で、バッジに反映したくないアカウントの「チェック」を外してください。
+
+後から追加したアカウントは、「チェック」を入れた状態となり、バッジに反映されます。アカウント追加後は、適宜設定を見直してください。
 
 ## 仕組み
 
@@ -33,7 +34,7 @@ Experiment API を使うため、インストール時に「すべての権限�
 
 ## 開発
 
-```
+``` text
 src/            アドオン本体（manifest.json ほか）
 src/api/        Experiment API（schema.json / implementation.js）
 scripts/build.sh  src/ を dist/*.xpi にまとめる

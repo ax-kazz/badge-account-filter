@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
   "name": "Badge Account Filter",
-  "version": "1.0.1",
-  "description": "未読バッジ（Dock / タスクバー）に数えるアカウントを選べるようにします。",
+  "version": "1.0.2",
+  "description": "未読バッジ（Dock / タスクバー）のアカウントを選んで表示できるようにします。",
   "author": "Kazuhiro Ono",
   "icons": {
     "32": "icon.svg",

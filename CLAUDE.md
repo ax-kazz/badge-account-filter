@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Thunderbird（140 以降）用の WebExtension アドオンです。未読バッジ（macOS の Dock、Windows のタスクバー）に数えるアカウントを選べるようにします。コメントや UI の文言、README は日本語で書いています。
+Thunderbird（140 以降）用の WebExtension アドオンです。未読バッジ（macOS の Dock、Windows のタスクバー）を、アカウントを選んで表示します。コメントや UI の文言、README は日本語で書いています。
 
 ## コマンド
 
