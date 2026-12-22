@@ -1,0 +1,20 @@
+[
+  {
+    "namespace": "badgeFilter",
+    "functions": [
+      {
+        "name": "setExcludedAccounts",
+        "type": "function",
+        "async": true,
+        "description": "未読バッジの集計から外すアカウントを設定し、件数を数え直す。",
+        "parameters": [
+          {
+            "name": "accountIds",
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        ]
+      }
+    ]
+  }
+]
