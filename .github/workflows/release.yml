@@ -8,7 +8,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Check tag matches manifest version
         run: |
           v=$(python3 -c 'import json;print(json.load(open("src/manifest.json"))["version"])')
