@@ -8,7 +8,8 @@ Thunderbird（140 以降）用の WebExtension アドオンです。未読バッ
 
 - ビルド：`scripts/build.sh`。`src/` を zip して `dist/badge-account-filter-<version>.xpi` を作る（VS Code のタスク「Build .xpi」でも同じ）
 - 動作確認：Thunderbird の `about:debugging` →「一時的なアドオンを読み込む」で `src/manifest.json` を選ぶ
-- テストと lint はない。動作は実際の Thunderbird で確かめる
+- テストはない。動作は実際の Thunderbird で確かめる
+- Markdown の lint：`.markdownlint.jsonc` の設定で `npx markdownlint-cli2 "**/*.md"` を実行する（VS Code では markdownlint 拡張機能が同じ設定を使う）
 - リリース：`src/manifest.json` の `version` を上げて、同じ番号のタグ（例 `v1.0.1`）を push する。`.github/workflows/release.yml` はタグとバージョンが一致するか確かめてから、`.xpi` を GitHub Release に添付する
 
 ## 構成
