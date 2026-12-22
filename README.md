@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD033 -->
 # <img src="src/icon.svg" width="48" height="48" align="absmiddle" alt=""> Badge Account Filter for Thunderbird
 
 Thunderbird の未読バッジ（macOS の Dock、Windows のタスクバー）を、アカウントを選んで表示するためのアドオンです。
