@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Thunderbird（140 以降）用の WebExtension アドオンです。未読バッジ（macOS の Dock、Windows のタスクバー）を、アカウントを選んで表示します。コメントや UI の文言、README は日本語で書いています。
+Thunderbird（140 以降）用の WebExtension アドオンです。未読バッジ（macOS の Dock、Windows のタスクバー）を、アカウントを選んで表示します。コメントと README は日本語で書いています。UI の文言は英語と日本語に対応しています（下の「多言語対応」）。
 
 ## コマンド
 
@@ -27,3 +27,10 @@ Thunderbird（140 以降）用の WebExtension アドオンです。未読バッ
 - `useNewCountInBadge`（`mail.biff.use_new_count_in_badge`、「新着数」表示）が有効なときは何もしない
 - `onShutdown` では、アプリの終了でなければ observer を外して数え直し、全アカウントを数える状態に戻す
 - Experiment API を使うので、インストール時に「すべての権限」を求める警告が出る
+
+## 多言語対応
+
+- UI の文言は `src/_locales/en/messages.json` と `src/_locales/ja/messages.json` に書く。Thunderbird の表示言語に合うものが使われ、どちらでもないときは `default_locale` の英語になる。文言を足すときは両方のファイルにキーを足す
+- `manifest.json` の説明は `__MSG_extensionDescription__` で参照する
+- JS では `browser.i18n.getMessage("キー")` で取り出す
+- 設定画面の HTML は自動では置き換わらないので、要素に `data-i18n="キー"` を付けておき、`options.js` の冒頭で文言を流し込む

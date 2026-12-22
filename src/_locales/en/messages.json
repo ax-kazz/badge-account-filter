@@ -1,0 +1,9 @@
+{
+  "extensionDescription": {
+    "message": "Choose which accounts count toward the unread badge (macOS Dock / Windows taskbar)."
+  },
+  "optionsTitle": { "message": "Accounts shown in the unread badge" },
+  "optionsDescription": {
+    "message": "Unread messages in unchecked accounts are not added to the Dock / taskbar badge."
+  }
+}

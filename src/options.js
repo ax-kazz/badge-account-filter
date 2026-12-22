@@ -1,5 +1,11 @@
 "use strict";
 
+// data-i18n 属性に書いたキーの文言（_locales/*/messages.json）を流し込む
+document.documentElement.lang = browser.i18n.getUILanguage();
+for (const el of document.querySelectorAll("[data-i18n]")) {
+  el.textContent = browser.i18n.getMessage(el.dataset.i18n);
+}
+
 async function render() {
   const list = document.getElementById("list");
   const accounts = await browser.accounts.list(false);

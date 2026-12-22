@@ -1,0 +1,9 @@
+{
+  "extensionDescription": {
+    "message": "未読バッジ（Dock / タスクバー）のアカウントを選んで表示できるようにします。"
+  },
+  "optionsTitle": { "message": "未読バッジに表示するアカウント" },
+  "optionsDescription": {
+    "message": "チェックを外したアカウントの未読は、Dock / タスクバーのバッジに加算されません。"
+  }
+}
